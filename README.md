@@ -1,11 +1,12 @@
-# jButtonFlash (EnjoyMyGripz Edition)
+﻿# jButtonFlash (TBC)
 
-Adds a flash animation to pressed action buttons.
+Adds a flash animation to pressed action buttons. EnjoyMyGripz edition for TBC Classic.
 
 ## Information
 
 - **Version:** 2.1.2-TBC
 - **Author:** enjoymygripz
+- **CurseForge:** https://www.curseforge.com/wow/addons/jbuttonflash-tbc
 
 ## Installation
 
@@ -15,4 +16,4 @@ Adds a flash animation to pressed action buttons.
 
 ## License
 
-See LICENSE file for details.
+See license/LICENSE file if present, otherwise All Rights Reserved by the author.
